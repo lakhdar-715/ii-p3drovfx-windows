@@ -1,0 +1,37 @@
+module qs.modules.settings.configs.dockUtilities
+
+DockUtilityCard 1.0 DockUtilityCard.qml
+UtilityConfigPage 1.0 UtilityConfigPage.qml
+TimerConfig 1.0 TimerConfig.qml
+PomodoroConfig 1.0 PomodoroConfig.qml
+StopwatchConfig 1.0 StopwatchConfig.qml
+AiUsageConfig 1.0 AiUsageConfig.qml
+FilesConfig 1.0 FilesConfig.qml
+ScreenshotsConfig 1.0 ScreenshotsConfig.qml
+ShelfConfig 1.0 ShelfConfig.qml
+FavoritesConfig 1.0 FavoritesConfig.qml
+WaterConfig 1.0 WaterConfig.qml
+DockUtilityCardGrid 1.0 DockUtilityCardGrid.qml
+ShapePicker 1.0 ShapePicker.qml
+SearchConfig 1.0 SearchConfig.qml
+DiskConfig 1.0 DiskConfig.qml
+ToolsConfig 1.0 ToolsConfig.qml
+SendConfig 1.0 SendConfig.qml
+ColorPickerConfig 1.0 ColorPickerConfig.qml
+ClipboardConfig 1.0 ClipboardConfig.qml
+LiveDrawConfig 1.0 LiveDrawConfig.qml
+ConverterConfig 1.0 ConverterConfig.qml
+BatteryConfig 1.0 BatteryConfig.qml
+CalendarConfig 1.0 CalendarConfig.qml
+ClockConfig 1.0 ClockConfig.qml
+MediaConfig 1.0 MediaConfig.qml
+WeatherConfig 1.0 WeatherConfig.qml
+TasksConfig 1.0 TasksConfig.qml
+SportsConfig 1.0 SportsConfig.qml
+PhoneConfig 1.0 PhoneConfig.qml
+PinConfig 1.0 PinConfig.qml
+TrashConfig 1.0 TrashConfig.qml
+StackConfig 1.0 StackConfig.qml
+WidgetColorsSection 1.0 WidgetColorsSection.qml
+DashboardConfig 1.0 DashboardConfig.qml
+NotificationsConfig 1.0 NotificationsConfig.qml

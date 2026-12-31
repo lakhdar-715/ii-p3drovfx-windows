@@ -1,0 +1,11 @@
+# Quickshell cache & local backups
+**/.qmlcache/
+_backup_*/
+*.log
+*.qslog
+*.tmp
+
+# Build artifacts (attach .exe installers via GitHub Releases, not git)
+installer/staging/
+installer/payload.zip
+installer/*.exe
